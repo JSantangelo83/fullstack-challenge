@@ -8,5 +8,7 @@ export const UserTypeormMapper: Mapper<UserEntity, User> = {
     name: entity.name,
     email: entity.email,
     roles: entity.roles,
+    phone: entity.phone,
+    pushToken:entity.pushToken,
   }),
 };

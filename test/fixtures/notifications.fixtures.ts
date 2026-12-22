@@ -16,6 +16,7 @@ export const validNotification = (
     {
       title: 'Notification title',
       content: 'Notification content',
+      channel: 'email'
     },
     overrides,
   );

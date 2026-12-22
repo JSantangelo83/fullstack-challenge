@@ -12,6 +12,7 @@ export const notificationSchema = z.object({
 export const createNotificationSchema = notificationSchema.pick({
   title: true,
   content: true,
+  channel: true
 });
 
 export const updateNotificationSchema = notificationSchema

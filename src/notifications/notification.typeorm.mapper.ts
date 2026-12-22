@@ -10,5 +10,6 @@ export const NotificationTypeormMapper: Mapper<
     id: entity.id,
     title: entity.title,
     content: entity.content,
+    channel: entity.channel,
   }),
 };

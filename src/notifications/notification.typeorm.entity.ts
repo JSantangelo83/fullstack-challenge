@@ -6,5 +6,5 @@ export class NotificationEntity implements Notification {
   @PrimaryGeneratedColumn('uuid') id: string;
   @Column() title: string;
   @Column() content: string;
-  @Column() channel: Channel;
+  @Column({ type: 'varchar' }) channel: Channel;
 }
